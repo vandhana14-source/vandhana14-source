@@ -88,3 +88,10 @@ An AI-powered full-stack application that automates the data science lifecycle.
 To become a skilled software engineer by building impactful applications and continuously improving my technical knowledge.
 
 **Thanks for visiting my profile! ⭐**
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=vandhana14-source&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=vandhana14-source\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=vandhana14-source&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=vandhana14-source\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages" /> \</p>
+
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=vandhana14-source&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vandhana14-source\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
