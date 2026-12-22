@@ -95,3 +95,15 @@ To become a skilled software engineer by building impactful applications and con
 ## 🔥 Contribution Streak
 
 \<p align="center">   \<img src="[https://streak-stats.demolab.com?user=vandhana14-source&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vandhana14-source\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/vandhana14-source">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
+
+💡 Open to learning opportunities, internships, collaborations, and interesting projects.
